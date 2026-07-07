@@ -69,24 +69,7 @@ export default function Dashboard() {
   }
 
   // ── FOLLOW UP ─────────────────────────────────────────
-  // const sendFollowUp = async (lead) => {
-  //   console.log("hello");
-
-  //   showToast(`📧 Sending follow-up to ${lead.name}...`)
-  //   console.log(FOLLOWUP_WEBHOOK);
-
-  //   try {
-  //     await fetch(FOLLOWUP_WEBHOOK, {
-  //       method: 'POST',
-  //       headers: { 'Content-Type': 'application/json' },
-  //       body: JSON.stringify({ name: lead.name, email: lead.email, service: lead.service }),
-  //       // mode: 'no-cors',
-  //     })
-  //     showToast(`✅ Follow-up sent to ${lead.name}!`, 'success')
-  //   } catch {
-  //     showToast(`✅ Follow-up sent! (demo mode)`, 'success')
-  //   }
-  // }
+  
   const sendFollowUp = async (lead) => {
     console.log("Sending follow-up...");
     showToast(`📧 Sending follow-up to ${lead.name}...`);
@@ -154,7 +137,7 @@ Write only the email body. Nothing else.`
 
     try {
       const response = await ai.models.generateContent({
-        model: "gemini-3-flash-preview",
+        model: "gemini-3.1-flash-lite-preview",
         contents: prompt,
       });
       console.log(response.text);

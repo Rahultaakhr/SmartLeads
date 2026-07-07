@@ -44,7 +44,7 @@ export default function Home() {
       </section>
 
       <footer className="footer">
-        <p>⚡ SmartLeads — BCA Major Project | Rahul | Roll No. 233032220051 | CRM Jat College, Haryana | GJU Hisar</p>
+        <p>⚡ SmartLeads — BCA Major Project | CRM Jat College, Haryana | GJU Hisar</p>
       </footer>
     </>
   )
